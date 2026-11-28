@@ -107,7 +107,7 @@ def test_generated_pages_have_site_brand_search_and_contacts():
         assert 'property="og:image" content="https://ddsverified.ir/logo-wordmark-square.webp"' in html
         assert '<form class="site-search" action="/" method="get" role="search">' in html
         assert 'name="q"' in html
-        for url in ("tel:+989999587786", "sms:+989999587786",
+        for url in ("tel:+989367070089", "sms:+989367070089",
                     "https://t.me/ddsverified_admin", "https://ble.ir/ddsverified_admin",
                     "https://rubika.ir/ddsverified_admin"):
             assert f'href="{url}"' in html

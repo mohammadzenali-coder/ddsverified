@@ -171,7 +171,7 @@ function updateCart() {
           <button class="checkout-btn bale" id="baleBtn">سفارش از طریق بله</button>
           <button class="checkout-btn rubika" id="rubikaBtn">سفارش از طریق روبیکا</button>
         </div>
-        <p class="checkout-note">لیست کپی‌شده را در پیام‌رسان دلخواه بفرستید؛ یا تماس بگیرید: <a href="tel:+989999587786" dir="ltr">+989999587786</a></p>
+        <p class="checkout-note">لیست کپی‌شده را در پیام‌رسان دلخواه بفرستید؛ یا تماس بگیرید: <a href="tel:+989367070089" dir="ltr">+989367070089</a></p>
         <details class="manual-order"><summary>مشاهده متن سفارش برای کپی دستی</summary><textarea id="checkoutMessage" class="checkout-message" readonly aria-label="متن سفارش برای کپی"></textarea></details>
       </div>
     </details>`;

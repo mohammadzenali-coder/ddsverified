@@ -12,7 +12,7 @@ from urllib.parse import quote
 BASE = "https://ddsverified.ir"
 WORDMARK = f"{BASE}/logo-wordmark.webp"
 SQUARE_LOGO = f"{BASE}/logo-wordmark-square.webp"
-CONTACT_NUMBER = "+989999587786"
+CONTACT_NUMBER = "+989367070089"
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 
 # URL slugs per shape key (locked — do not change after indexing)
