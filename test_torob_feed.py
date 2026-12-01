@@ -99,6 +99,9 @@ def test_known_product_content():
         "tc-26ef": "فرز الماسه پرداخت (5 عددی) - Needle FG 858",
         "tf-56c": "فرز تیپر فلت اند الماسه | Taper Flat End Burs",
         "fo-21ef": "فرز الماسه دندانپزشکی مدل توربین فلیم flame دور زرد",
+        "fo-34ef": "فرز تخم مرغی الماسی دور",
+        "fo-41ef": "فرز الماسه دندانپزشکی مدل توربین فلیم flame دور زرد",
+        "sf-41": "835 فرز فیشور کوتاه تراش توربین - 010",
         "tr-13c": "فرز تیپر روند اند الماسه | Taper Round End Burs",
     }
     assert {slug: d[slug]["title"] for slug in expected_titles} == expected_titles
